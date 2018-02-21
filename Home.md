@@ -1,3 +1,3 @@
 # Identity Firebase Stores
 ## Authentication
-## Index
+## [Index](https://github.com/aguacongas/Identity.Firebase/wiki/Index)
