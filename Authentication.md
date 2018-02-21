@@ -41,6 +41,7 @@ Next you can bind this file in an `AuthTokenOptions` or use [Google.Apis.Auth](h
 
 ## Firebase Id Token
 To use Firebase Id Token, you need to setup a user in your database and activate eMail/Password connection mode (this package support only this connection mode).  
+If you use Firebase Id Token the code cannot create [index](https://github.com/aguacongas/Identity.Firebase/wiki/Index) automaticaly. Read [Index](https://github.com/aguacongas/Identity.Firebase/wiki/Index) page for more informations.  
 ### eMail/Password
 
     var options = new EmailPasswordOptions();
