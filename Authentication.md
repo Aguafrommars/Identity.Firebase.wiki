@@ -40,12 +40,12 @@ services.AddIdentity<ApplicationUser, IdentityRole>()
 * Firestore
 
 ``` csharp
-    services.AddIdentity<ApplicationUser, IdentityRole>()
-        .AddFirestoreStores(options =>
-        {
-            Configuration.GetSection("AuthTokenOptions").Bind(options);
-        })
-        .AddDefaultTokenProviders();
+services.AddIdentity<ApplicationUser, IdentityRole>()
+    .AddFirestoreStores(options =>
+    {
+        Configuration.GetSection("AuthTokenOptions").Bind(options);
+    })
+    .AddDefaultTokenProviders();
 ```
 
 ### Load using [Google.Apis.Auth](https://github.com/google/google-api-dotnet-client)
