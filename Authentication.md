@@ -59,14 +59,6 @@ services.AddIdentity<ApplicationUser, IdentityRole>()
              .CreateScoped("https://www.googleapis.com/auth/userinfo.email", "https://www.googleapis.com/auth/firebase.database")
              .UnderlyingCredential;
     });
-
-services.AddIdentity<ApplicationUser, IdentityRole>()
-    .AddFirestoreStores("http://database url", provider =>
-    {
-        return GoogleCredential.FromFile("path to the private key file")
-            .CreateScoped("https://www.googleapis.com/auth/userinfo.email", "https://www.googleapis.com/auth/firebase.database")
-            .UnderlyingCredential;
-    });
 ```
 
 ## Firebase Id Token
