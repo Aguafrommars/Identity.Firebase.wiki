@@ -1,3 +1,5 @@
+## Realtime database
+
 Thoses rules are automaticaly created by stores implementations if you authenticate requests with an Oauth2 access token.  
 If you chose a Firebase ID token, you must add those rules manualy to your database.
 
@@ -20,3 +22,7 @@ If you chose a Firebase ID token, you must add those rules manualy to your datab
 			}
 		}
 	}
+
+## Cloud Firestore
+
+No index need.
