@@ -51,7 +51,28 @@ services.AddIdentity<ApplicationUser, IdentityRole>()
 ### Load using [Google.Apis.Auth](https://github.com/google/google-api-dotnet-client)
 *Supported by Realtime database only*
 
+> 3.2.0 or higther
+
+Set the envorinment variable *GOOGLE_APPLICATION_CREDENTIALS* with the path of the private key file and provide the project id
+
 ``` csharp
+services.AddIdentity<ApplicationUser, IdentityRole>()
+    .AddFirebaseStores("firestore project id");
+```
+
+or use the `AddFirebaseStores` extension to provide the file's path.
+
+``` csharp
+services.AddIdentity<ApplicationUser, IdentityRole>()
+    .AddFirebaseStores(provider =>
+    {
+        configuration.GetSection("FirestoreAuthTokenOptions").Bind(options);
+    }, "path to the private key file");
+```
+
+> Before 3.2.0
+
+```cs
 services.AddIdentity<ApplicationUser, IdentityRole>()
     .AddFirebaseStores("http://database url", provider =>
     {
